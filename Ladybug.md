@@ -11,7 +11,7 @@
 * Spawn in Groups of - 1-2
 * Will Attack - Spiders, Silverfish, Rats (Alex's Mobs)
 * Tempted by - Dormant Firefly, Silverfish in a Bottle
-* Drop - Ladybug Body (Consumable - Grants Slow Descent effect briefly, i.e. Feather Falling)
+* Drop - Ladybug Body (Consumable - Grants 1 Heart of Instant Health)
 ## About
 - Forest Dwellers
 - Tameable with Dormant Firefly, Silverfish in a bottle
