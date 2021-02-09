@@ -10,10 +10,10 @@
 ---
 * Spawn in Groups of - 1-2
 * Will Attack - Spiders, Silverfish, Rats (Alex's Mobs)
-* Tempted by - Silverfish in a bottle
+* Tempted by - Dormant Firefly, Silverfish in a Bottle
 * Drop - Ladybug Body (Consumable - Grants Slow Descent effect briefly, i.e. Feather Falling)
 ## About
 - Forest Dwellers
-- Tameable with Silverfish in a bottle
+- Tameable with Dormant Firefly, Silverfish in a bottle
 - Hostile at night if untamed
-- Can produce healing spit when fed spider's eyes, and will spit at you periodically if your health gets low
+- Can produce healing spit when fed dormant firefly and will spit at you periodically if your health gets low. Super spit if silverfish.
