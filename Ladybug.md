@@ -1,7 +1,7 @@
 <img src="https://media.discordapp.net/attachments/752923196755542026/808451833718243369/unknown.png" height="240.0px" align="left">
 
 # Ladybug
-* Demeanor - Neutral
+* Demeanor - Passive during Day, Hostile at Night
 * Health points - 24
 * Attack strength - 1
 * Inflicts - Poison
