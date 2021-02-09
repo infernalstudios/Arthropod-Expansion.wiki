@@ -4,7 +4,7 @@
 * Demeanor - Neutral
 * Health points - 24
 * Attack strength - 1
-* Inflicts with - Poison
+* Inflicts - Poison
 * Knockback - 1
 * Speed - Spider-tier
 ---
@@ -16,4 +16,3 @@
 - Forest Dwellers
 - Tameable with Silverfish in a bottle
 - Hostile at night if untamed
-- If fed more silverfish, boosts crop level in radius of bug.
