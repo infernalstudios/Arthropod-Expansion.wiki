@@ -16,3 +16,4 @@
 - Forest Dwellers
 - Tameable with Silverfish in a bottle
 - Hostile at night if untamed
+- Can produce healing spit when fed spider's eyes, and will spit at you periodically if your health gets low
