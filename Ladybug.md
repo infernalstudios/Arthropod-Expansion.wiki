@@ -11,7 +11,7 @@
 * Spawn in Groups of - 1-2
 * Will Attack - Spiders, Silverfish, Rats (Alex's Mobs)
 * Tempted by - Dormant Firefly, Silverfish in a Bottle
-* Drop - Ladybug Body (Consumable - Restores 1 full heart of health, like a weaker Potion of Instant Health)
+* Drop - Ladybug Body (Consumable - Restores 4 hunger, 6 saturation, and 1 full heart of health, like a weaker Potion of Instant Health)
 ## About
 - Forest Dwellers
 - Tamable with Dormant Firefly, Silverfish in a bottle
