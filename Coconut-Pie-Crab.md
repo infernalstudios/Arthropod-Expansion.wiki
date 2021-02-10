@@ -17,4 +17,4 @@ The Crab spawns on beach shores and guards its special Sandy Trove block that co
 The first time you melee attack it, it will steal your weapon! If the weapon is made of wood or stone, it breaks the tool. If it is made of iron or higher, it holds onto the weapon until it is defeated, using it against you! Try and attack with a shovel or pickaxe to minimize damage caused to yourself. Shooting it with arrows does not work, it is immune. If you throw a trident at it, it will throw the trident back at you!
 
 The Crab fights with Honor, and so if you beat it within 16 points from death, it surrenders and becomes Passive permanently.
-From here, offering it a Diamond will tame the creature, and saddling it will let you ride it for fun!
+From here, offering it a Diamond will tame the creature, and saddling it will let you ride it for fun! When passive, can also be Sheared for a new Coconut Shield, a variant of the regular one!
