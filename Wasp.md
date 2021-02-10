@@ -8,6 +8,8 @@
 * Speed - Bee-tier
 ---
 * Spawns - Periodically from their Wasp Nest
-* Will Attack - Players, Villagers, Zombies
+* Will Attack - Players, Villagers, Zombies, Spiders, Ladybugs, Fireflies, Silverfish
 * Drop - EXP
 * Nest Drop - Figs (Consumable item), used to make Fig Rolls (Better consumable item) that grant brief Haste effect.
+## About
+Nasty creatures that only wish to kill. Breaking their Nest releases five more at once, in exchange for the useful Fig drop that lets you dig faster!
